@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/user-context-menu)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Context Menu` `User Info` `Utility` `Bot` `Code`
+`Discord` `discord.js` `Context Menu` `User Info` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `user-info-menu.js` file inside the `commands` folder
