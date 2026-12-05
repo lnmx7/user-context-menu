@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/user-context-menu)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Context Menu` `User Info` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
