@@ -2,7 +2,7 @@
 
 > A command that shows up when you right-click any member → Apps, and displays their account info: ID, account creation date and the date they joined the server.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/user-context-menu)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/user-context-menu)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Context Menu` `User Info` `Utility` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`user-info-menu.js`](user-info-menu.js).
 أمر يظهر عند الضغط كليك يمين على أي عضو ← التطبيقات، ويعرض معلومات حسابه: المعرّف وتاريخ إنشاء الحساب وتاريخ دخوله السيرفر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/user-context-menu/releases)
